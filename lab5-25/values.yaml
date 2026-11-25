@@ -1,0 +1,15 @@
+replicaCount: 3
+image:
+  repository: lab5-25
+  tag: "1.0"
+service:
+  nodePort: 30080
+config:
+  greeting: Hello
+  student: Serikbol
+  variant: "25"
+db:
+  enabled: true
+  name: appdb
+  user: appuser
+  password: pass-25
